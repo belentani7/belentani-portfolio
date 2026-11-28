@@ -1,41 +1,39 @@
-name: Deploy Portfolio
+# This repository currently publishes through GitHub Pages' legacy branch source.
+# Verify the Vite artifact here without initiating a second, incompatible deployment.
+name: Verify Portfolio Build
 
 on:
   push:
+    branches: [main]
+  pull_request:
     branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: verify-portfolio-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  build:
+  verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
-      - run: npm run check
-      - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: out
-
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      # Legacy peer resolution is needed by the existing Builder/Vite toolchain.
+      - name: Install reproducible dependencies
+        run: npm ci --legacy-peer-deps --ignore-scripts --no-audit --no-fund
+      - name: Check TypeScript
+        run: npm run check
+      - name: Build Vite artifact
+        run: npm run build
+      - name: Require generated HTML
+        run: test -s dist/index.html
