@@ -97,7 +97,7 @@ color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
       <h1>Belentani Portfolio</h1>
       <p>Producto completo con home hero, shader WebGL animado, y stack moderno listo para producción.</p>
       <div class="hero-actions">
-        <a href="#" class="btn-primary">Ver Características</a>
+        <a href="ampliacion.html" class="btn-primary">Explorar proyectos</a>
         <a href="#stack" class="btn-secondary">Ver Stack</a>
       </div>
     </div>
@@ -156,8 +156,17 @@ color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
   function resize() { canvas.width = canvas.clientWidth * window.devicePixelRatio; canvas.height = canvas.clientHeight * window.devicePixelRatio; gl.viewport(0, 0, canvas.width, canvas.height); gl.uniform2f(rl, canvas.width, canvas.height); }
   window.addEventListener('resize', resize);
   resize();
-  function render(time) { gl.uniform1f(tl, time * 0.001); gl.uniform2f(ml, mouse.x, mouse.y); gl.drawArrays(gl.TRIANGLES, 0, 6); requestAnimationFrame(render); }
-  requestAnimationFrame(render);
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function render(time) {
+    gl.uniform1f(tl, time * 0.001);
+    gl.uniform2f(ml, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLES, 0, 6);
+    if (!reduceMotion && !document.hidden) requestAnimationFrame(render);
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && !reduceMotion) requestAnimationFrame(render);
+  });
+  render(0);
 })();
 </script>
 <!-- belentani-ampliacion:start -->
