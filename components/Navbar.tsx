@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 const navLinks = [
   { href: "/#about", label: "Sobre mí" },
   { href: "/#projects", label: "Proyectos" },
-  { href: "/#skills", label: "Skills" },
+  { href: "/#skills", label: "Competencias" },
   { href: "/#blog", label: "Blog" },
   { href: "/#contact", label: "Contacto" },
 ];
@@ -53,15 +53,15 @@ export default function Navbar() {
               </Link>
             ))}
             <a
-              href="https://www.belentani.es"
+              href="https://belentani.es"
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 text-sm text-gold hover:text-gold-light transition-colors rounded-lg hover:bg-white/5"
             >
-              Plataforma ↗
+              Web artística ↗
             </a>
             <a
-              href="#contact"
+              href="/#contact"
               className="ml-2 px-5 py-2 rounded-lg bg-gold/10 border border-gold/20 text-gold text-sm font-medium hover:bg-gold/20 transition-colors"
             >
               Hablemos
@@ -71,7 +71,8 @@ export default function Navbar() {
           <button
             className="md:hidden text-neutral-400 p-2"
             onClick={() => setOpen(!open)}
-            aria-label="Menu"
+            aria-label={open ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={open}
           >
             <div className="w-5 h-4 relative flex flex-col justify-between">
               <span
@@ -120,7 +121,7 @@ export default function Navbar() {
                 </motion.div>
               ))}
               <motion.a
-                href="https://www.belentani.es"
+                href="https://belentani.es"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setOpen(false)}
@@ -129,7 +130,7 @@ export default function Navbar() {
                 transition={{ delay: navLinks.length * 0.05 }}
                 className="block py-4 text-2xl font-display text-gold hover:text-gold-light transition-colors text-center"
               >
-                Plataforma ↗
+                Web artística ↗
               </motion.a>
             </div>
           </motion.div>
