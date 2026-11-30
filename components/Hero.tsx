@@ -125,7 +125,7 @@ export default function Hero() {
           <div className="text-xl md:text-2xl text-neutral-400 mb-4 h-10">
             <TypeWriter
               words={[
-                "Metacognición de Alto Nivel",
+                "Análisis de comportamiento",
                 "Análisis de Patrones Humanos",
                 "Evaluación de IA",
                 "Diseño de Sistemas de Confianza",
@@ -139,8 +139,7 @@ export default function Hero() {
             transition={{ delay: 0.8 }}
             className="text-base md:text-lg text-neutral-500 max-w-2xl mx-auto mb-12 leading-relaxed"
           >
-            Arquitecto de sistemas de confianza. Analizo comportamiento humano
-            con precisión clínica y construyo interfaces que protegen y conectan.
+            Experiencia en Trust & Safety, evaluación de IA y análisis de comportamiento. Desarrollo proyectos de tecnología aplicada e interfaces centradas en las personas.
           </motion.p>
 
           <motion.div

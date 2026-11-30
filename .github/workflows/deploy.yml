@@ -1,5 +1,5 @@
 # This repository currently publishes through GitHub Pages' legacy branch source.
-# Verify the Vite artifact here without initiating a second, incompatible deployment.
+# Verify the Next.js static export here without initiating a second, incompatible deployment.
 name: Verify Portfolio Build
 
 on:
@@ -33,7 +33,7 @@ jobs:
         run: npm ci --legacy-peer-deps --ignore-scripts --no-audit --no-fund
       - name: Check TypeScript
         run: npm run check
-      - name: Build Vite artifact
+      - name: Build Next.js static export
         run: npm run build
       - name: Require generated HTML
-        run: test -s dist/index.html
+        run: test -s out/index.html
