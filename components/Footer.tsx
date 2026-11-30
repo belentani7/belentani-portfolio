@@ -15,15 +15,16 @@ export default function Footer() {
 
           <div className="flex items-center gap-6">
             <a
-              href="https://www.belentani.es"
+              href="https://belentani.es"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-gold hover:text-gold-light transition-colors"
             >
-              Plataforma ↗
+              Web artística ↗
             </a>
             <a
-              href="https://github.com/belentani7pedro"
+              href="https://github.com/belentani7"
+              aria-label="GitHub"
               target="_blank"
               rel="noopener"
               className="text-neutral-500 hover:text-gold transition-colors"
@@ -34,6 +35,7 @@ export default function Footer() {
             </a>
             <a
               href="https://linkedin.com/in/pedro-belentani"
+              aria-label="LinkedIn"
               target="_blank"
               rel="noopener"
               className="text-neutral-500 hover:text-gold transition-colors"
@@ -44,6 +46,7 @@ export default function Footer() {
             </a>
             <a
               href="mailto:belentani7pedro@gmail.com"
+              aria-label="Correo electrónico"
               className="text-neutral-500 hover:text-gold transition-colors"
             >
               <svg
