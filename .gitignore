@@ -25,6 +25,7 @@ node_modules/
 .turbo/
 dist/
 build/
+out/
 coverage/
 *.log
 .DS_Store
@@ -63,3 +64,6 @@ secrets.json
 .npmrc
 .pypirc
 .user_env
+
+.vercel
+.env*
