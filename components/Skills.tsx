@@ -4,25 +4,25 @@ import { motion } from "framer-motion";
 
 const skillCategories = [
   {
-    title: "Desarrollo",
+    title: "Sistemas IA & Engenharia Full-Stack",
     icon: "💻",
     skills: [
-      { name: "React / Next.js", level: 90 },
-      { name: "TypeScript", level: 85 },
-      { name: "Tailwind CSS", level: 95 },
-      { name: "Python", level: 75 },
-      { name: "Node.js", level: 75 },
+      { name: "Next.js 15/16 · React 19 · TypeScript Strict", level: 94 },
+      { name: "Orquestração Multi-Agente (NOIACORE / MCP)", level: 95 },
+      { name: "Python 3.12+ (FastAPI / DSP / Automação)", level: 88 },
+      { name: "Java 21 · Spring Boot 3 · APIs Resilientes", level: 84 },
+      { name: "Web Crypto AES-256-GCM & Arquitetura RGPD", level: 92 },
     ],
   },
   {
-    title: "Análisis & Confianza",
+    title: "Trust & Safety & Segurança IA",
     icon: "🛡️",
     skills: [
-      { name: "Trust & Safety", level: 95 },
-      { name: "Threat Intelligence", level: 90 },
-      { name: "AI Evaluation", level: 85 },
-      { name: "UX Research", level: 80 },
-      { name: "Red-teaming", level: 85 },
+      { name: "Trust & Safety Operations (6+ anos escala global)", level: 97 },
+      { name: "Threat Intelligence & Padrões Adversariais", level: 94 },
+      { name: "LLM Evaluation, RLHF & AI Red-Teaming", level: 92 },
+      { name: "Governança RGPD / Privacidade por Design", level: 90 },
+      { name: "Auditoria Automatizada (PVC-U / Gitleaks)", level: 91 },
     ],
   },
   {
@@ -37,14 +37,14 @@ const skillCategories = [
     ],
   },
   {
-    title: "Herramientas & Diseño",
+    title: "WebGL 3D & Engenharia Sonora",
     icon: "🎨",
     skills: [
-      { name: "Framer Motion", level: 85 },
-      { name: "UI/UX Design", level: 80 },
-      { name: "Git / GitHub", level: 85 },
-      { name: "Docker", level: 70 },
-      { name: "IA / LLM Tools", level: 85 },
+      { name: "Three.js · React Three Fiber · GLSL Shaders", level: 92 },
+      { name: "Otimização GPU Integrada (Intel UHD 620)", level: 93 },
+      { name: "Produção Vocal 432 Hz / -14 LUFS (2938680 DK)", level: 90 },
+      { name: "Design Systems Acessíveis (WCAG 2.2 AA)", level: 89 },
+      { name: "Git / CI Hygiene / Vercel & GCP Vertex AI", level: 90 },
     ],
   },
 ];

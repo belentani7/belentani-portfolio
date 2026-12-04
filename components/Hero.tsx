@@ -102,7 +102,7 @@ export default function Hero() {
           >
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
             <span className="text-xs text-neutral-400 tracking-wider uppercase">
-              Disponible para proyectos
+              Engenharia de Produto Independente · 2026 · RGPD &amp; AES-256
             </span>
           </motion.div>
 
@@ -112,7 +112,7 @@ export default function Hero() {
             transition={{ delay: 0.5 }}
             className="text-gold text-sm tracking-[0.4em] uppercase mb-6 font-display"
           >
-            Trust & Safety · AI Evaluation · UX Research
+            Independent Product Engineering · AI Systems · Trust &amp; Safety · 3D WebGL
           </motion.p>
 
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold mb-6 font-display leading-[0.9] tracking-tight">
@@ -125,10 +125,10 @@ export default function Hero() {
           <div className="text-xl md:text-2xl text-neutral-400 mb-4 h-10">
             <TypeWriter
               words={[
-                "Metacognición de Alto Nivel",
-                "Análisis de Patrones Humanos",
-                "Evaluación de IA",
-                "Diseño de Sistemas de Confianza",
+                "Engenharia de Produto Independente (2026)",
+                "Orquestração Multi-Agente & Sistemas IA",
+                "Arquitetura Trust & Safety & AES-256",
+                "Experiências 3D WebGL & Produção Vocal",
               ]}
             />
           </div>
@@ -139,8 +139,8 @@ export default function Hero() {
             transition={{ delay: 0.8 }}
             className="text-base md:text-lg text-neutral-500 max-w-2xl mx-auto mb-12 leading-relaxed"
           >
-            Arquitecto de sistemas de confianza. Analizo comportamiento humano
-            con precisión clínica y construyo interfaces que protegen y conectan.
+            Engenheiro de Produto Independente (2026). Construo sistemas de IA em produção,
+            arquiteturas de segurança e privacidade RGPD (AES-256-GCM) e ecossistemas imersivos WebGL.
           </motion.p>
 
           <motion.div
@@ -184,9 +184,9 @@ export default function Hero() {
             className="mt-20 grid grid-cols-3 gap-8 max-w-md mx-auto"
           >
             {[
-              { value: "8+", label: "Artículos publicados" },
-              { value: "5+", label: "Proyectos" },
-              { value: "4", label: "Idiomas" },
+              { value: "7 Anos", label: "Trust & Safety Global" },
+              { value: "23+", label: "Sistemas em Produção" },
+              { value: "4", label: "Idiomas (PT/ES/EN/CA)" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <div className="text-2xl font-bold text-gold font-display">

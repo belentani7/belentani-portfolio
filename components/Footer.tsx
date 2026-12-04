@@ -23,9 +23,10 @@ export default function Footer() {
               Plataforma ↗
             </a>
             <a
-              href="https://github.com/belentani7pedro"
+              href="https://github.com/belentani7"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
+              aria-label="GitHub belentani7"
               className="text-neutral-500 hover:text-gold transition-colors"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -43,7 +44,8 @@ export default function Footer() {
               </svg>
             </a>
             <a
-              href="mailto:belentani7pedro@gmail.com"
+              href="mailto:belentani7studio@proton.com"
+              aria-label="Contacto belentani7studio@proton.com"
               className="text-neutral-500 hover:text-gold transition-colors"
             >
               <svg
@@ -62,8 +64,8 @@ export default function Footer() {
             </a>
           </div>
 
-          <p className="text-xs text-neutral-600">
-            Hecho con Next.js &amp; Framer Motion
+          <p className="text-xs text-neutral-500">
+            Engenharia de Produto Independente 2026 · RGPD &amp; AES-256-GCM · belentani7studio@proton.com
           </p>
         </div>
       </div>

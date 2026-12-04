@@ -4,27 +4,27 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
-    title: "Cassandra Complex",
+    title: "Belentani CV Studio (CV-AI)",
     description:
-      "Plataforma de salud mental para la comunidad LGBTQ+. Análisis de comportamiento, detección de patrones de riesgo, intervención preventiva.",
-    tags: ["Next.js", "TypeScript", "BuildAI", "Análisis"],
-    status: "En desarrollo",
+      "Estúdio documental local-first de engenharia de produto (2026): adaptação ATS offline, conformidade RGPD (Art. 5, 17, 20) e cofre cifrado AES-256-GCM.",
+    tags: ["Next.js 16", "TypeScript", "AES-256-GCM", "RGPD"],
+    status: "Produção 2026",
     color: "from-purple-500/20 to-pink-500/20",
   },
   {
-    title: "Belentani Music",
+    title: "Una Galaxia Que Se Recorre & JUDAS",
     description:
-      "Producción y distribución musical independiente. R&B, EDM, experimental. Universo visual completo con worldbuilding profesional.",
-    tags: ["Audio", "DistroKid", "Producción", "Visual"],
-    status: "Activo",
+      "Ecossistema imersivo 3D WebGL/Three.js otimizado para GPUs integradas (Intel UHD 620) e pipeline neural de voz artística (2938680 Records DK · 432 Hz / -14 LUFS).",
+    tags: ["Three.js", "GLSL", "RVC v2", "WebGL UHD 620"],
+    status: "Ativo 2026",
     color: "from-gold/20 to-amber-500/20",
   },
   {
-    title: "NOIACORE v3",
+    title: "NOIACORE v4.32 & Secure-T",
     description:
-      "Lead prospector automatizado. Sistema de detección de amenazas y análisis de comportamiento para plataformas digitales.",
-    tags: ["Python", "FastAPI", "Análisis", "Automatización"],
-    status: "Completado",
+      "Orquestração autônoma multi-agente, servidores MCP, gateway IA resiliente e plataforma de Trust & Safety / Threat Intelligence.",
+    tags: ["Python", "MCP", "Trust & Safety", "PVC-U"],
+    status: "Produção 2026",
     color: "from-green-500/20 to-emerald-500/20",
   },
   {

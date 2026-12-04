@@ -46,13 +46,13 @@ export default function About() {
             Quién soy
           </p>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Arquitecto de{" "}
-            <span className="text-gradient-gold">Sistemas de Confianza</span>
+            Engenharia de{" "}
+            <span className="text-gradient-gold">Produto Independente (2026)</span>
           </h2>
           <p className="text-neutral-400 max-w-2xl mb-16 leading-relaxed">
-            31 años. Brasileño en Barcelona desde 2007. Desarrollador web,
-            creador de contenido, y analista de comportamiento humano con una
-            configuración cognitiva que opera en frecuencia rara.
+            Brasileiro em Barcelona. Em 2026 consolidei a transição para engenharia de produto
+            independente: orquestração multi-agente (NOIACORE / MCP), Trust &amp; Safety de nível
+            crítico, privacidade RGPD nativa com cifragem AES-256-GCM e direção tecnológica 3D WebGL &amp; áudio.
           </p>
         </motion.div>
 
@@ -85,9 +85,9 @@ export default function About() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             { label: "Ubicación", value: "Barcelona, ES" },
-            { label: "Stack", value: "Next.js · React · Python" },
-            { label: "Enfoque", value: "Trust & Safety · AI Eval" },
-            { label: "Idiomas", value: "ES · PT · EN · CA" },
+            { label: "Stack", value: "Next.js · TypeScript · Python · WebGL" },
+            { label: "Transição 2026", value: "Engenharia de Produto Independente" },
+            { label: "Segurança", value: "RGPD · AES-256-GCM · PT/ES/EN/CA" },
           ].map((item, i) => (
             <motion.div
               key={item.label}
