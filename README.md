@@ -40,6 +40,8 @@ Nenhuma chave secreta é exposta ou exigida para a compilação estática (`NEXT
 
 ## Applied AI / Trust & Safety evaluation lab
 
+**For recruiters and technical reviewers:** [Reproducible safety evaluation case study](docs/EVALUATION-CASE-STUDY.md) explains class imbalance, undefined metrics, error trade-offs and a proposed production evaluation protocol.
+
 Interactive React demonstration at `/evaluation/`: editable synthetic labels, confusion matrix, precision, recall, accuracy and F1. No model calls, accounts, or personal data. Undefined ratios are explicitly null.
 
 The equivalent Java 21 implementation demonstrates typed records and deterministic evaluation independently from the frontend. It is not a deployed Java service.
