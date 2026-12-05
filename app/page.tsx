@@ -17,6 +17,7 @@ export default function Home() {
       <SovereignLab />
       <BlogPreview posts={posts} />
       <Projects />
+      <section className="mx-auto max-w-5xl px-5 py-12"><h2 className="text-2xl font-semibold">Applied AI evaluation</h2><p className="mt-3 text-neutral-300">Explore a reproducible Trust &amp; Safety classifier evaluation with synthetic examples.</p><a className="mt-4 inline-block text-gold-light underline" href="./evaluation/">Open the interactive evaluation lab</a></section>
       <Skills />
       <Contact />
     </>

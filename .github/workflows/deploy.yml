@@ -1,5 +1,5 @@
 # This repository currently publishes through GitHub Pages' legacy branch source.
-# Verify the Vite artifact here without initiating a second, incompatible deployment.
+# Verify the Next.js static export here without initiating a second, incompatible deployment.
 name: Verify Portfolio Build
 
 on:
@@ -31,9 +31,17 @@ jobs:
       # Legacy peer resolution is needed by the existing Builder/Vite toolchain.
       - name: Install reproducible dependencies
         run: npm ci --legacy-peer-deps --ignore-scripts --no-audit --no-fund
+      - name: Test JavaScript
+        run: node --test tests/*.test.mjs
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Test Java evaluation
+        run: javac -d /tmp/evaluation java/evaluation/Evaluation.java && java -cp /tmp/evaluation Evaluation
       - name: Check TypeScript
         run: npm run check
-      - name: Build Vite artifact
+      - name: Build Next.js static export
         run: npm run build
       - name: Require generated HTML
-        run: test -s dist/index.html
+        run: test -s out/index.html
