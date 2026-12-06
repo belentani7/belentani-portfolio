@@ -37,3 +37,21 @@ npm run build
 ## Variáveis de Ambiente
 
 Nenhuma chave secreta é exposta ou exigida para a compilação estática (`NEXT_PUBLIC_SITE_URL` opcional para URL canônica).
+
+## Applied AI / Trust & Safety evaluation lab
+
+**For recruiters and technical reviewers:** [Reproducible safety evaluation case study](docs/EVALUATION-CASE-STUDY.md) explains class imbalance, undefined metrics, error trade-offs and a proposed production evaluation protocol.
+
+Interactive React demonstration at `/evaluation/`: editable synthetic labels, confusion matrix, precision, recall, accuracy and F1. No model calls, accounts, or personal data. Undefined ratios are explicitly null.
+
+The equivalent Java 21 implementation demonstrates typed records and deterministic evaluation independently from the frontend. It is not a deployed Java service.
+
+```sh
+node --test tests/evaluation.test.mjs
+javac -d .java-check java/evaluation/Evaluation.java
+java -cp .java-check Evaluation
+npm run check
+npm run build
+```
+
+Limitations: toy binary labels are not a benchmark, human moderation policy, or evidence of production accuracy. A production evaluation would require representative data, reviewer agreement, severity and fairness analysis.
