@@ -32,8 +32,9 @@ jobs:
       - name: Install reproducible dependencies
         run: npm ci --legacy-peer-deps --ignore-scripts --no-audit --no-fund
       - name: Check TypeScript
-        run: npm run check
+        run: npm run typecheck
       - name: Build Vite artifact
         run: npm run build
       - name: Require generated HTML
-        run: test -s dist/index.html
+        # next.config declara output: "export": `next build` escribe en out/, no en dist/.
+        run: test -s out/index.html
