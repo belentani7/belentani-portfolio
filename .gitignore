@@ -67,3 +67,7 @@ secrets.json
 
 .vercel
 .env*
+target/
+*.class
+.vercel/
+.claude/
