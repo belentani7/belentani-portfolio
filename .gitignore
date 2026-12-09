@@ -1,0 +1,65 @@
+# Generated OS metadata, Python bytecode, and HTML reports
+htmlcov/
+playwright-report/
+
+# Generated operating-system metadata and Python bytecode
+Thumbs.db
+Desktop.ini
+desktop.ini
+._*
+__MACOSX/
+__pycache__/
+*.pyc
+*.pyo
+
+
+# --- guardias-sinc-2026-10-08 (auto) ---
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.next/
+.nuxt/
+.turbo/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+
+# secretos — añadido por la auditoría; revisar y ajustar
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa
+id_ed25519
+.secrets
+secrets.json
+
+# secretos — añadido por la auditoría; revisar y ajustar
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa
+id_ed25519
+.secrets
+secrets.json
+.npmrc
+.pypirc
+.user_env
