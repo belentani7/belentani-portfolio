@@ -1,5 +1,6 @@
-import { getAllPosts } from "@/lib/blog";
 import Link from "next/link";
+
+import { getAllPosts } from "@/lib/blog";
 
 export default function BlogPage() {
   const posts = getAllPosts();

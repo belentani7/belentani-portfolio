@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+
 import type { Post } from "@/lib/blog";
 
 const categoryColors: Record<string, string> = {

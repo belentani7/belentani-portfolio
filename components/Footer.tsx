@@ -25,7 +25,7 @@ export default function Footer() {
             <a
               href="https://github.com/belentani7pedro"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               className="text-neutral-500 hover:text-gold transition-colors"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -35,7 +35,7 @@ export default function Footer() {
             <a
               href="https://linkedin.com/in/pedro-belentani"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               className="text-neutral-500 hover:text-gold transition-colors"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">

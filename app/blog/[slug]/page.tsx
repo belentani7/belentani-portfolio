@@ -1,8 +1,9 @@
-import { getAllPosts, getPostBySlug } from "@/lib/blog";
-import { remark } from "remark";
-import html from "remark-html";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { remark } from "remark";
+import html from "remark-html";
+
+import { getAllPosts, getPostBySlug } from "@/lib/blog";
 
 export async function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));

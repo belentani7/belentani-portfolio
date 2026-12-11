@@ -142,7 +142,7 @@ export default function Contact() {
                 <a
                   href="https://linkedin.com/in/pedro-belentani"
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-4 text-neutral-400 hover:text-gold transition-colors group"
                 >
                   <div className="w-10 h-10 rounded-xl bg-surface-light flex items-center justify-center group-hover:bg-gold/10 transition-colors">
@@ -164,7 +164,7 @@ export default function Contact() {
                 <a
                   href="https://github.com/belentani7pedro"
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-4 text-neutral-400 hover:text-gold transition-colors group"
                 >
                   <div className="w-10 h-10 rounded-xl bg-surface-light flex items-center justify-center group-hover:bg-gold/10 transition-colors">
