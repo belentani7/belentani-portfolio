@@ -1,3 +1,4 @@
+import GenesisRuntime from './genesis/GenesisRuntime';
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
@@ -61,6 +62,7 @@ export default function RootLayout({
         <Navbar />
         <main>{children}</main>
         <Footer />
+        <GenesisRuntime />
       </body>
     </html>
   );
