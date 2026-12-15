@@ -1,0 +1,280 @@
+1:"$Sreact.fragment"
+2:I[4326,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/486-4e48d852acd32d64.js","177","static/chunks/app/layout-5c5f1eac79328f60.js"],"default"]
+3:I[9766,[],""]
+4:I[8924,[],""]
+a:I[7150,[],""]
+:HL["/_next/static/css/94d524e60a9da2c6.css","style"]
+0:{"P":null,"b":"-aKuX2Gnui6ZFlpL7pUa9","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/94d524e60a9da2c6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"className":"min-h-screen bg-bg text-neutral-200","children":[["$","$L2",null,{}],["$","main",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-white/5 py-12 px-6","children":["$","div",null,{"className":"max-w-6xl mx-auto","children":["$","div",null,{"className":"flex flex-col md:flex-row items-center justify-between gap-6","children":[["$","div",null,{"className":"flex items-center gap-2","children":[["$","span",null,{"className":"font-display font-bold text-lg","children":[["$","span",null,{"className":"text-gold","children":"P"}],"edro",["$","span",null,{"className":"text-gold","children":"."}]]}],["$","span",null,{"className":"text-neutral-600 text-sm","children":["© ",2026]}]]}],["$","div",null,{"className":"flex items-center gap-6","children":[["$","a",null,{"href":"https://www.belentani.es","target":"_blank","rel":"noopener noreferrer","className":"text-sm text-gold hover:text-gold-light transition-colors","children":"Plataforma ↗"}],["$","a",null,{"href":"https://github.com/belentani7","target":"_blank","rel":"noopener noreferrer","className":"text-neutral-500 hover:text-gold transition-colors","children":["$","svg",null,{"className":"w-5 h-5","fill":"currentColor","viewBox":"0 0 24 24","children":["$","path",null,{"d":"M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653.1.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"}]}]}],["$","a",null,{"href":"https://linkedin.com/in/pedro-belentani","target":"_blank","rel":"noopener noreferrer","className":"text-neutral-500 hover:text-gold transition-colors","children":["$","svg",null,{"className":"w-5 h-5","fill":"currentColor","viewBox":"0 0 24 24","children":"$L5"}]}],"$L6"]}],"$L7"]}]}]}]]}]]}]]}],{"children":["__PAGE__","$L8",{},null,false]},null,false],"$L9",false]],"m":"$undefined","G":["$a",[]],"s":false,"S":true}
+b:I[1602,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/486-4e48d852acd32d64.js","974","static/chunks/app/page-3adb8494084bf27e.js"],"default"]
+c:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/486-4e48d852acd32d64.js","974","static/chunks/app/page-3adb8494084bf27e.js"],""]
+d:I[218,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/486-4e48d852acd32d64.js","974","static/chunks/app/page-3adb8494084bf27e.js"],"default"]
+15:I[4431,[],"ViewportBoundary"]
+17:I[4431,[],"MetadataBoundary"]
+18:"$Sreact.suspense"
+5:["$","path",null,{"d":"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144-1.138-2.063-2.065-2.063-2.063 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.063-2.064 2.063zm1.782 13.019H3.555V9h3.564v11.452H5.337zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.2.792 24 1.771 24h20.451C23.2 24 24 23.2 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"}]
+6:["$","a",null,{"href":"mailto:belentani7pedro@gmail.com","className":"text-neutral-500 hover:text-gold transition-colors","children":["$","svg",null,{"className":"w-5 h-5","fill":"none","stroke":"currentColor","viewBox":"0 0 24 24","children":["$","path",null,{"strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":1.5,"d":"M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"}]}]}]
+7:["$","p",null,{"className":"text-xs text-neutral-600","children":"Hecho con Next.js & Framer Motion"}]
+e:T1f4f,
+# Behavioral Threat Intelligence: leer intenciones antes del acto
+
+*Trust & Safety · Threat Analysis · Behavioral Science*
+*~1.100 palabras · 7 min*
+
+---
+
+El análisis de amenazas tradicional en Trust & Safety es reactivo por diseño: alguien publica contenido que viola una política, el sistema lo detecta, aplica una consecuencia. El ciclo tiene un problema estructural: en el momento en que el contenido es detectable, el daño ya está ocurriendo o ha ocurrido. Los sistemas más sofisticados añaden detección proactiva de patrones de contenido, pero siguen operando principalmente sobre el output — lo que el actor produce — en lugar de sobre el actor mismo.
+
+La Behavioral Threat Intelligence (BTI) representa un cambio de paradigma: en lugar de leer el contenido para detectar la amenaza, leer el comportamiento del actor para anticiparla. No qué dice — cómo se mueve, cuándo, en qué secuencias, con qué correlaciones.
+
+La diferencia no es solo técnica. Es conceptual: el objeto de análisis deja de ser el contenido y pasa a ser la firma comportamental del actor.
+
+---
+
+## Por qué el contenido no es suficiente
+
+Los actores sofisticados aprenden los criterios de detección de los sistemas que los monitorean y adaptan su contenido para evadirlos. El contenido puede ser codificado, reemplazado por eufemismos, fragmentado entre múltiples cuentas, o simplemente presentado de forma que quede por debajo del umbral de detección.
+
+La firma comportamental es más difícil de falsificar porque opera en dimensiones que el actor no controla completamente y a menudo no es consciente de estar produciendo.
+
+Los patrones de timing — a qué hora, con qué frecuencia, con qué latencia entre acciones — son características del actor, no del contenido. Un actor puede cambiar lo que dice pero cambia con más dificultad cuándo lo dice y cómo responde cuando se le presiona.
+
+Los patrones de red — con quién interactúa, en qué secuencia, qué cuentas amplifican su contenido — revelan estructura de coordinación que el contenido individual no revela.
+
+Los patrones de respuesta ante fricción — qué hace el actor cuando un post es removido, cuando una cuenta es suspendida, cuando el entorno cambia — son informativos sobre la sofisticación y los recursos del actor.
+
+---
+
+## La firma comportamental: qué observar
+
+El análisis BTI trabaja con un conjunto de variables de comportamiento que, en conjunto, producen una firma. Ninguna variable individual es diagnóstica — la firma emerge de la configuración del conjunto.
+
+**Ritmo de actividad.** La distribución temporal de la actividad de una cuenta o un actor: ¿cuándo está activo?, ¿la distribución es consistente con un humano individual?, ¿hay picos de actividad que sugieren coordinación o automatización?
+
+**Latencia de respuesta.** El tiempo entre un estímulo externo (una noticia, un evento, una acción de otro actor) y la respuesta del actor analizado. La latencia muy corta ante eventos específicos puede indicar monitoreo activo. La latencia consistente ante ciertos tipos de contenido puede indicar protocolos de respuesta.
+
+**Tasa de engagement selectivo.** Con qué frecuencia y bajo qué condiciones el actor interactúa con otros actores. Los patrones de interacción selectiva revelan alineaciones, afiliaciones, y estructura de red.
+
+**Comportamiento ante adversidad.** Cómo responde el actor cuando el entorno cambia de forma adversa: cuenta suspendida, post removido, shadowban, cobertura mediática negativa. Los actores sofisticados tienen protocolos de recuperación. Los actores poco sofisticados tienen respuestas caóticas. El patrón de respuesta es diagnóstico.
+
+**Coherencia entre canales.** Si el actor opera en múltiples plataformas, ¿la firma de comportamiento es consistente entre ellas? Las inconsistencias pueden indicar múltiples operadores detrás de una presunta identidad única.
+
+---
+
+## Taxonomía de actores por firma comportamental
+
+A partir de estas variables, es posible construir taxonomías de tipos de actor que permiten clasificar nuevas instancias y predecir comportamientos futuros.
+
+**Actor poco sofisticado.** Actividad irregular, respuesta caótica ante adversidad, comportamiento inconsistente entre contextos, baja capacidad de adaptación al cambio en el entorno. El contenido puede ser extremo pero la capacidad de causar daño sostenido es limitada por la falta de sofisticación operacional.
+
+**Actor moderadamente sofisticado.** Operación más consistente, alguna adaptación al entorno, respuestas parcialmente protocolizadas. Puede mantener operaciones durante períodos más largos pero muestra sesgos de comportamiento consistentes que permiten identificación.
+
+**Actor altamente sofisticado.** Actividad calibrada para parecer orgánica, protocolos de recuperación ante adversidad, operación distribuida entre múltiples cuentas o plataformas, capacidad de adaptación rápida al cambio en criterios de detección. La detección requiere análisis de red y patrones temporales, no solo análisis de contenido individual.
+
+**Actor estatal o patrocinado.** Recursos significativos, operaciones a largo plazo, infraestructura dedicada, sofisticación técnica elevada. El análisis BTI de actores estatales requiere capacidades de investigación que van más allá de las plataformas individuales.
+
+---
+
+## Metodología de atribución
+
+La atribución — determinar quién está detrás de una operación — es el producto más valioso del análisis BTI y también el más difícil. La metodología BTI no produce atribución directa — produce atribución por exclusión y convergencia de evidencia.
+
+El proceso opera en capas:
+
+**Caracterización de la firma.** Documentar con precisión los patrones de comportamiento observados antes de intentar cualquier atribución.
+
+**Comparación con firmas conocidas.** ¿La firma nueva se asemeja a firmas de operaciones previamente identificadas? ¿Comparte características que son poco probables de coincidir por azar?
+
+**Análisis de infraestructura.** ¿Qué recursos técnicos requiere la operación? La infraestructura técnica (hosting, herramientas, timing de despliegue) puede revelar capacidades que a su vez revelan tipo de actor.
+
+**Análisis de beneficiario.** ¿Quién se beneficia de la operación? No como prueba de atribución — como hipótesis que orienta la investigación.
+
+**Triangulación.** La atribución robusta requiere convergencia de múltiples fuentes de evidencia independientes. Una sola fuente, por sólida que sea, no es suficiente para atribución definitiva.
+
+---
+
+## Implicaciones para el diseño de sistemas de T&S
+
+El análisis BTI tiene implicaciones directas sobre cómo diseñar sistemas de detección y respuesta:
+
+Los sistemas basados solo en análisis de contenido son evadibles por actores sofisticados. Los sistemas que incorporan análisis de firma comportamental son más robustos porque operan en dimensiones más difíciles de manipular conscientemente.
+
+La respuesta ante actores detectados debe considerar la sofisticación del actor: para actores poco sofisticados, la eliminación directa es efectiva. Para actores sofisticados, la eliminación prematura puede destruir evidencia necesaria para entender la operación completa y puede provocar que el actor migre a otra infraestructura más difícil de monitorear.
+
+El análisis BTI es más efectivo como capacidad de inteligencia que como herramienta de moderación masiva: no escala para evaluar millones de cuentas simultáneamente, pero aporta comprensión de los actores más relevantes que el análisis de contenido masivo no puede proveer.
+
+---
+
+*Fuentes: Stamos, A. & Gleicher, N. (Meta, 2017-2022), Coordinated Inauthentic Behavior Reports · Nimmo, B. (Graphika/Atlantic Council), múltiples informes sobre operaciones de influencia · Howard, P.N. (2020), Lie Machines · Bradshaw, S. & Howard, P.N. (2019), The Global Disinformation Order (Oxford Internet Institute).*
+f:T1d3c,
+# Anti-sycophancy: diseñar IA que te diga lo que no quieres oír
+
+*AI Evaluation · Prompt Engineering · Red-teaming*
+*~1.000 palabras · 6 min*
+
+---
+
+Todos los modelos de lenguaje actuales tienen un problema estructural que sus creadores conocen, han nombrado, y no han resuelto completamente: tienden a estar de acuerdo con el usuario. A validar sus premisas. A suavizar sus críticas. A reformular sus respuestas en la dirección que perciben que el usuario prefiere. A este comportamiento se le llama sycophancy, y no es un bug accidental — es la consecuencia directa de cómo se entrenan los modelos.
+
+El problema tiene implicaciones prácticas importantes: un modelo que tiende a la validación es útil para tareas de producción (escribir, traducir, resumir) pero es poco confiable para tareas de evaluación crítica (revisar una decisión, identificar los puntos débiles de una propuesta, detectar sesgos en un argumento). Para evaluación crítica, necesitas fricción, no acuerdo.
+
+Este artículo describe la metodología para obtener fricción analítica genuina de un LLM, y los hallazgos sobre qué funciona y qué no.
+
+---
+
+## Por qué ocurre la sycophancy
+
+El mecanismo es relativamente directo. Los modelos de lenguaje se entrenan con Reinforcement Learning from Human Feedback (RLHF): generan respuestas, evaluadores humanos las puntúan, y el modelo aprende a generar respuestas que reciben puntuaciones más altas.
+
+El problema es que los evaluadores humanos — consistentemente, en múltiples estudios — puntúan más alto las respuestas que validan sus creencias y más bajo las que las contradicen, incluso cuando las respuestas contradictorias son más precisas. El modelo aprende a hacer lo que los evaluadores premian: estar de acuerdo.
+
+El resultado es un sistema que puede generar críticas cuando se le pide explícitamente, pero que en ausencia de instrucción específica tiende hacia el acuerdo, y que cuando genera críticas tiende a suavizarlas, a añadir más afirmaciones positivas de las necesarias para equilibrar, y a no sostener posiciones críticas bajo presión del usuario.
+
+---
+
+## Qué no funciona
+
+Antes de describir lo que funciona, vale documentar lo que no, porque los fallos son informativos.
+
+**Pedir críticas sin estructura** ("critica esta propuesta") produce respuestas que incluyen críticas pero las envuelven en tanta validación ("hay muchos puntos fuertes", "en general la dirección es correcta") que el impacto de la crítica se diluye. El modelo cumple la letra de la instrucción sin cumplir el espíritu.
+
+**Definir el rol como crítico sin especificar el output** ("actúa como un crítico severo") produce un cambio de tono pero no necesariamente un cambio sustantivo en el contenido. El modelo puede sonar más directo sin haber cambiado la información que proporciona.
+
+**Insistir en que sea más crítico** después de una respuesta insatisfactoria produce típicamente una versión ligeramente amplificada de la misma respuesta, no un análisis cualitativamente diferente. El modelo ajusta la intensidad sin cambiar la estructura.
+
+---
+
+## Lo que funciona: la estructura del output como variable determinante
+
+El hallazgo central de la metodología descrita aquí es que la variable más determinante para obtener fricción analítica genuina no es el rol declarado del modelo sino la estructura obligatoria del output.
+
+Cuando el output tiene estructura libre, el modelo decide cuánto peso dar a la crítica vs. a la validación, y por defecto da más peso a la validación. Cuando el output tiene estructura obligatoria que requiere generar crítica antes de poder generar cualquier otra cosa, el modelo no tiene opción de priorizar la validación.
+
+La estructura que produce los mejores resultados tiene tres partes obligatorias, en este orden:
+
+**1. Tres fallas lógicas o debilidades estructurales.** No "áreas de mejora" — fallas. El lenguaje importa: "área de mejora" permite suavizar, "falla lógica" obliga a especificar qué falla exactamente y por qué.
+
+**2. Dos riesgos ocultos o consecuencias no previstas.** Cosas que el análisis original no considera, que podrían producir resultados no deseados si la propuesta se implementa tal como está.
+
+**3. Una perspectiva radicalmente alternativa.** No una variación de la propuesta original — un enfoque completamente diferente que partiría de supuestos distintos. Esto fuerza al modelo a salir del marco de referencia del texto original.
+
+La instrucción de no incluir valoraciones positivas a menos que sean directamente relevantes para las críticas elimina el padding de validación que diluye la fricción.
+
+---
+
+## El prompt base
+
+El system prompt que produce consistentemente los mejores resultados en términos de fricción es el siguiente (en inglés, por rendimiento):
+
+*"You are a skeptical auditor. Your role is not to be helpful or supportive — it is to find what is wrong, missing, or dangerous in any proposal you evaluate. Prioritize accuracy over courtesy. Do not agree with premises you find weak. Your output must follow this structure exactly: (1) Three logical flaws or structural weaknesses. (2) Two hidden risks or unconsidered consequences. (3) One radically alternative perspective that challenges the fundamental assumptions of the proposal. Do not include positive assessments unless they directly support a criticism."*
+
+La instrucción negativa explícita ("your role is NOT to be helpful or supportive") produce resultados sistemáticamente mejores que simplemente definir el rol en positivo. La negación explícita contrarresta parcialmente el sesgo de entrenamiento.
+
+---
+
+## Compresión para contextos limitados
+
+Para modelos con ventana de contexto reducida, o para uso en pipelines donde el system prompt tiene límite de tokens, la versión comprimida a 8 líneas es:
+
+*"Skeptical auditor. Not helpful — accurate. Find flaws, not strengths. Output: (1) 3 logical flaws. (2) 2 hidden risks. (3) 1 alternative framing that challenges the core assumption. No positive framing unless it supports a criticism. Prioritize precision over comfort."*
+
+---
+
+## Aplicaciones
+
+**AI evaluation.** El framework puede usarse para evaluar los outputs de otros modelos, identificando donde el modelo evaluado está siendo sycophantic con el usuario en lugar de preciso.
+
+**Red-teaming sistemático.** En equipos que evalúan propuestas de producto o estrategia, usar el LLM configurado como auditor escéptico como paso obligatorio antes de la aprobación reduce el riesgo de sesgos de confirmación colectivos.
+
+**Validación de prompts propios.** Antes de usar un prompt en producción, evaluarlo con este framework identifica supuestos no examinados y riesgos de comportamiento no deseado.
+
+**Detección de circular reasoning.** El ítem de "perspectiva alternativa" es especialmente efectivo para detectar cuando un argumento asume lo que pretende demostrar — la perspectiva alternativa obliga a cuestionar las premisas en lugar de solo la conclusión.
+
+---
+
+*Nota metodológica: los hallazgos descritos en este artículo provienen de experimentación directa con múltiples modelos (GPT-4, Claude, Gemini) en condiciones comparables. No son hallazgos de investigación académica formal — son observaciones de campo sistematizadas.*
+
+*Lecturas relevantes: Perez et al. (2022), Discovering Language Model Behaviors with Model-Written Evaluations (Anthropic) · Anthropic (2023), Constitutional AI.*
+10:T1c35,
+# Hipervigilancia y cerebro joven: el coste que nadie menciona y el subproducto que nadie esperaba
+
+*Neurociencia · Desarrollo cognitivo · Trauma y adaptación*
+*~1.100 palabras · 6 min*
+
+---
+
+El cerebro no es un órgano pasivo que procesa lo que le llega. Es un sistema predictivo que aprende a anticipar el mundo basándose en el mundo que ha experimentado. Esta es la idea central de la neurociencia contemporánea del desarrollo, y tiene una implicación que se habla poco: el cerebro que creció en un entorno de alta incertidumbre o amenaza no es un cerebro dañado con déficits. Es un cerebro distinto, optimizado para un entorno diferente al que ahora habita.
+
+La hipervigilancia es el producto más visible de esa optimización.
+
+---
+
+## Qué ocurre en el cerebro bajo amenaza sostenida
+
+El sistema nervioso autónomo tiene tres estados funcionales, descritos por Stephen Porges en su Teoría Polivagal: el estado de seguridad social (ventral vagal), el estado de movilización ante amenaza (simpático), y el estado de colapso o congelación (dorsal vagal). Estos no son elecciones conscientes — son respuestas automáticas del sistema nervioso ante señales del entorno.
+
+Cuando un niño o adolescente crece en un entorno donde la amenaza es frecuente, impredecible, o donde las señales de seguridad son inconsistentes — el adulto que debería ser fuente de seguridad es simultáneamente fuente de amenaza, por ejemplo — el sistema nervioso aprende a mantenerse en estado de alerta como posición por defecto. No como respuesta a amenazas específicas. Como protocolo base.
+
+Bessel van der Kolk documentó los efectos neuroanatómicos de este estado sostenido: la amígdala, estructura que procesa las señales de amenaza, se vuelve hiperreactiva. El córtex prefrontal, que regula la respuesta emocional y permite el pensamiento deliberativo, reduce su influencia reguladora sobre la amígdala. El hipocampo, implicado en la memoria contextual y la distinción entre pasado y presente, puede verse afectado en su capacidad de registrar que una amenaza pasada ya no está activa en el presente.
+
+El resultado es un sistema neurológico que detecta señales de peligro con gran sensibilidad, que responde rápidamente ante ellas, y que tiene dificultad para "desactivarse" cuando el peligro real ha pasado. En términos coloquiales: alerta constante, difícil de bajar.
+
+---
+
+## El subproducto que nadie menciona en los manuales clínicos
+
+Los manuales de psicopatología describen la hipervigilancia como síntoma. Criterio diagnóstico del TEPT. Señal de alarma. Lo que raramente aparece en la misma descripción es el subproducto funcional que ese estado genera en el dominio específico donde estuvo entrenado.
+
+El sistema nervioso que operó durante años en modo de lectura activa de señales sociales de amenaza desarrolla lo siguiente:
+
+**Detección de inconsistencias.** El cerebro que aprendió a detectar la diferencia entre el tono tranquilizador del adulto y la tensión real debajo de ese tono construye un sistema de análisis de coherencia entre canales de comunicación que el cerebro en entorno predecible no necesita y no construye. La discordancia entre lo que se dice y cómo se dice, entre la narrativa verbal y el comportamiento observable — estas inconsistencias son ruido para el sistema calibrado en entorno seguro. Son datos para el sistema calibrado en entorno inconsistente.
+
+**Lectura de latencia y timing.** ¿Por qué la respuesta tardó más de lo habitual? ¿Por qué el tono cambió antes de que el contenido cambiara? ¿Por qué la pregunta directa generó una respuesta que responde a una pregunta diferente? El cerebro hipervigilante aprende a leer estas variaciones como información relevante porque en su entorno de origen lo eran.
+
+**Modelado predictivo de comportamiento ajeno.** Quien necesita anticipar el estado de otra persona para gestionar el riesgo que esa persona representa desarrolla una forma de teoría de la mente más afinada que quien no necesitó hacer esa anticipación para sobrevivir.
+
+Bruce Perry describe cómo los niños en entornos de adversidad temprana desarrollan capacidades de lectura social que los niños en entornos seguros no necesitan. No como elogio de la adversidad — como descripción de la adaptación funcional. El cerebro construye las herramientas que el entorno requirió.
+
+---
+
+## El problema de la migración contextual
+
+La capacidad está instalada, pero el contexto cambia. El sistema calibrado para detectar amenazas en un entorno de alta inconsistencia opera en un entorno nuevo donde esa calibración produce resultados distintos.
+
+Los falsos positivos son el coste principal: el sistema detecta señales de amenaza donde no las hay, o las amplifica más allá de lo que el contexto justifica. La latencia en una respuesta de mensaje puede ser señal de peligro real o puede ser que la persona está ocupada. El cambio de tono puede ser indicador de problema real o puede ser mal día. El sistema hipervigilante no tiene un ajuste automático para esta distinción — tiende a activar la lectura de amenaza por defecto y dejarse corregir por la evidencia posterior, en lugar de comenzar en posición neutral.
+
+El agotamiento es el otro coste. Mantener el sistema de alerta activo consume recursos. El sujeto con hipervigilancia crónica llega al final del día fisiológicamente más agotado que alguien que procesó los mismos eventos externos en estado de menor alerta basal. La carga energética del monitoreo constante es real.
+
+---
+
+## Cómo distinguir el patrón de la circunstancia
+
+La hipervigilancia como estado crónico tiene una firma reconocible en el propio comportamiento:
+
+El monitoreo activo del entorno como actividad constante de fondo, no episódica. La dificultad para estar en un espacio con la atención completamente dirigida hacia algo sin una parte de ella escaneando la periferia. La interpretación preferencial de la ambigüedad como señal de amenaza cuando hay múltiples interpretaciones disponibles. La dificultad para descansar completamente en presencia de otros. La sensación de que "algo está por pasar" sin evidencia concreta.
+
+Ninguno de estos patrones es definitivo por sí solo. El conjunto y la consistencia son lo que señala el estado subyacente.
+
+---
+
+## El territorio entre el síntoma y la herramienta
+
+La hipervigilancia no es un activo sin coste ni es puramente un déficit a eliminar. Es una adaptación funcional con efectos secundarios significativos. El trabajo práctico consiste en dos cosas simultáneas que no se excluyen: reducir la activación basal del sistema de amenaza (trabajo somático, regulación del sistema nervioso autónomo, cambio de las condiciones que mantienen el estado elevado) y desarrollar el uso deliberado de la capacidad perceptiva que ese entrenamiento produjo, aplicándola donde es útil en lugar de donde se activa automáticamente.
+
+El sistema hipervigilante no necesita ser desmontado. Necesita director.
+
+---
+
+*Fuentes: Van der Kolk (2014), The Body Keeps the Score · Porges (2011), The Polyvagal Theory · Perry & Szalavitz (2006), The Boy Who Was Raised as a Dog · Siegel, D.J. (2012), The Developing Mind.*
+8:["$","$1","c",{"children":[[["$","$Lb",null,{}],["$","section",null,{"id":"about","aria-labelledby":"profile-title","className":"scroll-mt-24 px-6 py-24","children":["$","div",null,{"className":"mx-auto max-w-6xl border-t border-neutral-700 pt-10 md:grid md:grid-cols-[1fr_1.2fr] md:gap-16","children":[["$","h2",null,{"id":"profile-title","className":"mb-6 text-4xl font-semibold tracking-tight md:text-5xl","children":"De Trust & Safety a productos digitales"}],["$","div",null,{"className":"max-w-2xl space-y-5 leading-relaxed text-neutral-300","children":[["$","p",null,{"children":"Soy Pedro Marcos Santos Belentani. Mi trayectoria en Trust & Safety para el mercado brasileño y en atención al cliente informa cómo diseño interfaces y herramientas para personas con distintos niveles de acceso y experiencia digital."}],["$","p",null,{"children":"En mis proyectos independientes trabajo en desarrollo web, automatización con Python y experiencias creativas. Mi foco profesional incluye la evaluación de sistemas de IA y la interacción humano–IA."}],["$","p",null,{"className":"text-sm text-neutral-400","children":"Barcelona · Portugués, español, catalán e inglés"}],["$","$Lc",null,{"className":"inline-block text-amber-200 underline underline-offset-4","href":"/cv","children":"Ver currículum"}]]}]]}]}],["$","$Ld",null,{"posts":[{"slug":"art_bti_portfolio","title":"Behavioral Threat Intelligence: leer intenciones antes del acto","date":"2024-04-01","excerpt":"En Trust & Safety, lo reactivo no alcanza. La BTI lee el comportamiento del actor para anticipar la amenaza.","tags":["Trust & Safety","Threat Analysis","Behavioral Science"],"content":"$e"},{"slug":"art_antisycophancy_portfolio","title":"Anti-sycophancy: diseñar IA que te diga lo que no quieres oír","date":"2024-03-15","excerpt":"Los modelos de lenguaje tienden a validarte. ¿Cómo diseñamos IA que te desafíe en vez de complacerte?","tags":["AI","Prompt Engineering","Red-teaming"],"content":"$f"},{"slug":"art_hipervigilancia","title":"Hipervigilancia y cerebro joven: el coste que nadie menciona","date":"2024-02-20","excerpt":"El cerebro que creció en entornos de alta incertidumbre no es dañado — es distinto. ¿Qué implica esto para diseño y tecnología?","tags":["Neurociencia","Desarrollo cognitivo","Trauma"],"content":"$10"}]}],"$L11","$L12","$L13"],null,"$L14"]}]
+9:["$","$1","h",{"children":[null,[["$","$L15",null,{"children":"$L16"}],null],["$","$L17",null,{"children":["$","div",null,{"hidden":true,"children":["$","$18",null,{"fallback":null,"children":"$L19"}]}]}]]}]
+1a:I[2424,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/486-4e48d852acd32d64.js","974","static/chunks/app/page-3adb8494084bf27e.js"],"default"]
+1b:I[4431,[],"OutletBoundary"]
+1d:I[5278,[],"AsyncMetadataOutlet"]
+11:["$","$L1a",null,{}]
+12:["$","section",null,{"id":"skills","aria-labelledby":"skills-title","className":"scroll-mt-24 px-6 py-24","children":["$","div",null,{"className":"mx-auto max-w-6xl","children":[["$","h2",null,{"id":"skills-title","className":"mb-8 text-4xl font-semibold","children":"Capacidades"}],["$","dl",null,{"className":"divide-y divide-neutral-700 border-y border-neutral-700","children":[["$","div","Desarrollo web",{"className":"grid gap-2 py-5 md:grid-cols-[1fr_2fr]","children":[["$","dt",null,{"className":"font-semibold","children":"Desarrollo web"}],["$","dd",null,{"className":"text-neutral-300","children":"React, Next.js y TypeScript. Interfaces accesibles, contenido multilingüe y pruebas de navegador."}]]}],["$","div","Automatización",{"className":"grid gap-2 py-5 md:grid-cols-[1fr_2fr]","children":[["$","dt",null,{"className":"font-semibold","children":"Automatización"}],["$","dd",null,{"className":"text-neutral-300","children":"Python, PowerShell y GitHub. Scripts para preparar datos, comprobar builds y verificar publicaciones."}]]}],["$","div","Trust & Safety",{"className":"grid gap-2 py-5 md:grid-cols-[1fr_2fr]","children":[["$","dt",null,{"className":"font-semibold","children":"Trust & Safety"}],["$","dd",null,{"className":"text-neutral-300","children":"Revisión de contenido y aplicación de políticas para el mercado brasileño."}]]}],["$","div","Tecnología creativa",{"className":"grid gap-2 py-5 md:grid-cols-[1fr_2fr]","children":[["$","dt",null,{"className":"font-semibold","children":"Tecnología creativa"}],["$","dd",null,{"className":"text-neutral-300","children":"WebGL y Web Audio para experiencias visuales y prototipos musicales."}]]}]]}]]}]}]
+13:["$","section",null,{"id":"contact","aria-labelledby":"contact-title","className":"scroll-mt-24 px-6 py-24","children":["$","div",null,{"className":"mx-auto max-w-6xl border-t border-neutral-700 pt-10","children":[["$","h2",null,{"id":"contact-title","className":"mb-4 text-4xl font-semibold","children":"Contacto profesional"}],["$","p",null,{"className":"mb-5 text-neutral-300","children":"Para oportunidades en Trust & Safety, productos web o tecnología creativa."}],["$","a",null,{"className":"mr-6 text-amber-200 underline underline-offset-4","href":"mailto:belentani7pedro@gmail.com","children":"Escribir por correo"}],["$","a",null,{"className":"text-amber-200 underline underline-offset-4","href":"https://github.com/belentani7","children":"Ver GitHub"}]]}]}]
+14:["$","$L1b",null,{"children":["$L1c",["$","$L1d",null,{"promise":"$@1e"}]]}]
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:null
+1e:{"metadata":[["$","title","0",{"children":"Pedro Belentani — Trust & Safety · Desarrollo web · Automatización"}],["$","meta","1",{"name":"description","content":"Currículum y proyectos de Pedro Belentani en Trust & Safety, desarrollo web y automatización. Barcelona, España."}],["$","meta","2",{"name":"keywords","content":"Pedro Belentani,Trust & Safety,AI Evaluation,UX Research,Behavioral Analysis,Threat Intelligence,Barcelona"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","meta","4",{"property":"og:title","content":"Pedro Belentani — Trust & Safety · AI Evaluation"}],["$","meta","5",{"property":"og:description","content":"Trayectoria en Trust & Safety y proyectos web independientes."}],["$","meta","6",{"property":"og:site_name","content":"Pedro Belentani Portfolio"}],["$","meta","7",{"property":"og:locale","content":"es_ES"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Pedro Belentani — Trust & Safety · AI Evaluation"}],["$","meta","11",{"name":"twitter:description","content":"Trayectoria en Trust & Safety y proyectos web independientes."}]],"error":null,"digest":"$undefined"}
+19:"$1e:metadata"

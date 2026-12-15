@@ -1,82 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useEffect, useState } from "react";
-
-function Particles() {
-  const [particles] = useState(() =>
-    Array.from({ length: 50 }, (_, i) => ({
-      id: i,
-      x: Math.random() * 100,
-      y: Math.random() * 100,
-      size: Math.random() * 3 + 1,
-      delay: Math.random() * 5,
-      duration: Math.random() * 10 + 10,
-    }))
-  );
-
-  return (
-    <div className="absolute inset-0 overflow-hidden pointer-events-none">
-      {particles.map((p) => (
-        <motion.div
-          key={p.id}
-          className="absolute rounded-full bg-gold/20"
-          style={{
-            left: `${p.x}%`,
-            top: `${p.y}%`,
-            width: p.size,
-            height: p.size,
-          }}
-          animate={{
-            y: [0, -30, 0],
-            opacity: [0.1, 0.6, 0.1],
-          }}
-          transition={{
-            duration: p.duration,
-            repeat: Infinity,
-            delay: p.delay,
-            ease: "easeInOut",
-          }}
-        />
-      ))}
-    </div>
-  );
-}
-
-function TypeWriter({ words }: { words: string[] }) {
-  const [index, setIndex] = useState(0);
-  const [text, setText] = useState("");
-  const [isDeleting, setIsDeleting] = useState(false);
-
-  useEffect(() => {
-    const current = words[index];
-    const timeout = setTimeout(
-      () => {
-        if (!isDeleting) {
-          setText(current.substring(0, text.length + 1));
-          if (text === current) {
-            setTimeout(() => setIsDeleting(true), 2000);
-          }
-        } else {
-          setText(current.substring(0, text.length - 1));
-          if (text === "") {
-            setIsDeleting(false);
-            setIndex((prev) => (prev + 1) % words.length);
-          }
-        }
-      },
-      isDeleting ? 50 : 100
-    );
-    return () => clearTimeout(timeout);
-  }, [text, isDeleting, index, words]);
-
-  return (
-    <span className="text-gradient-gold">
-      {text}
-      <span className="animate-pulse">|</span>
-    </span>
-  );
-}
 
 export default function Hero() {
   return (
@@ -85,7 +9,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(202,138,4,0.08)_0%,transparent_70%)]" />
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/5 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-gold/3 rounded-full blur-3xl" />
-      <Particles />
+
 
       <div className="max-w-5xl mx-auto text-center relative z-10">
         <motion.div
@@ -112,7 +36,7 @@ export default function Hero() {
             transition={{ delay: 0.5 }}
             className="text-gold text-sm tracking-[0.4em] uppercase mb-6 font-display"
           >
-            Trust & Safety · AI Evaluation · UX Research
+            Trust & Safety · Desarrollo web · Automatización
           </motion.p>
 
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold mb-6 font-display leading-[0.9] tracking-tight">
@@ -122,16 +46,6 @@ export default function Hero() {
             </span>
           </h1>
 
-          <div className="text-xl md:text-2xl text-neutral-400 mb-4 h-10">
-            <TypeWriter
-              words={[
-                "Metacognición de Alto Nivel",
-                "Análisis de Patrones Humanos",
-                "Evaluación de IA",
-                "Diseño de Sistemas de Confianza",
-              ]}
-            />
-          </div>
 
           <motion.p
             initial={{ opacity: 0 }}
@@ -139,8 +53,7 @@ export default function Hero() {
             transition={{ delay: 0.8 }}
             className="text-base md:text-lg text-neutral-500 max-w-2xl mx-auto mb-12 leading-relaxed"
           >
-            Arquitecto de sistemas de confianza. Analizo comportamiento humano
-            con precisión clínica y construyo interfaces que protegen y conectan.
+            Experiencia en Trust & Safety para el mercado brasileño y proyectos independientes de educación digital, web y tecnología creativa.
           </motion.p>
 
           <motion.div

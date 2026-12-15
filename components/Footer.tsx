@@ -23,7 +23,7 @@ export default function Footer() {
               Plataforma ↗
             </a>
             <a
-              href="https://github.com/belentani7pedro"
+              href="https://github.com/belentani7"
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-500 hover:text-gold transition-colors"

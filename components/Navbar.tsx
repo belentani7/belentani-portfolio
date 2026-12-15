@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 
 const navLinks = [
+  { href: "/cv", label: "CV" },
   { href: "/#about", label: "Sobre mí" },
   { href: "/#projects", label: "Proyectos" },
   { href: "/#skills", label: "Skills" },
@@ -60,12 +61,12 @@ export default function Navbar() {
             >
               Plataforma ↗
             </a>
-            <a
-              href="#contact"
+            <Link
+              href="/#contact"
               className="ml-2 px-5 py-2 rounded-lg bg-gold/10 border border-gold/20 text-gold text-sm font-medium hover:bg-gold/20 transition-colors"
             >
               Hablemos
-            </a>
+            </Link>
           </div>
 
           <button

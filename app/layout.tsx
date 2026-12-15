@@ -1,4 +1,3 @@
-import GenesisRuntime from './genesis/GenesisRuntime';
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
@@ -7,9 +6,9 @@ import "./globals.css";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Pedro Belentani — Trust & Safety · AI Evaluation · UX Research",
+  title: "Pedro Belentani — Trust & Safety · Desarrollo web · Automatización",
   description:
-    "Portfolio y blog de Pedro Belentani. Analista de comportamiento humano, evaluador de IA, arquitecto de sistemas de confianza. Barcelona, España.",
+    "Currículum y proyectos de Pedro Belentani en Trust & Safety, desarrollo web y automatización. Barcelona, España.",
   keywords: [
     "Pedro Belentani",
     "Trust & Safety",
@@ -22,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pedro Belentani — Trust & Safety · AI Evaluation",
     description:
-      "Analista de comportamiento humano. Arquitecto de sistemas de confianza.",
+      "Trayectoria en Trust & Safety y proyectos web independientes.",
     type: "website",
     locale: "es_ES",
     siteName: "Pedro Belentani Portfolio",
@@ -31,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pedro Belentani — Trust & Safety · AI Evaluation",
     description:
-      "Analista de comportamiento humano. Arquitecto de sistemas de confianza.",
+      "Trayectoria en Trust & Safety y proyectos web independientes.",
   },
   robots: {
     index: true,
@@ -62,7 +61,7 @@ export default function RootLayout({
         <Navbar />
         <main>{children}</main>
         <Footer />
-        <GenesisRuntime />
+
       </body>
     </html>
   );

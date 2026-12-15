@@ -176,3 +176,18 @@ h1, h2, h3, h4, h5, h6 {
     scroll-behavior: auto !important;
   }
 }
+
+@media print {
+  body:has(.resume-page) {
+    background: white;
+    color: black;
+  }
+
+  body:has(.resume-page) > :is(nav, footer) {
+    display: none !important;
+  }
+
+  .resume-page section {
+    break-inside: avoid;
+  }
+}
