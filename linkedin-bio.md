@@ -1,51 +1,62 @@
-# LinkedIn Bio — Pedro Belentani
+# LinkedIn Bio — Pedro Marcos Santos Belentani (BELENTANI)
 
 ## Headline
-AI Engineer & Creative Technologist | Multi-Agent Systems Architect | Immersive Web Experiences | Music Tech Innovator
+AI Systems Engineer · Trust & Safety Specialist · Creative Technologist | Multi-Agent Architectures | Java 21 LTS & Python 3.12 | 3D WebGL / WebGPU | 8+ Years Google/TELUS Partnership
 
 ## About
-🎯 Building bridges between artificial intelligence and human creativity.
+🎯 **Building Sovereign AI Systems, Ethical Guardrails & Immersive Computing.**
 
-8+ years decoding complex patterns at scale at TELUS DIGITAL (Google partnership), now specializing in multi-agent AI systems, immersive web experiences, and AI-powered creative tools that ship to production.
+8+ years decoding complex patterns and engineering algorithmic quality at scale with **TELUS DIGITAL in strategic partnership with Google**, now architecting resilient multi-agent AI ecosystems, zero-leak Trust & Safety infrastructures, and high-performance WebGL/WebGPU computing experiences that ship to production.
 
-━━━ What I Deliver ━━━
+Master in Artificial Intelligence for Creative Industries (LABASAD, Barcelona). Dual presence in São Paulo (Brazil) and Barcelona (Spain).
 
-→ Multi-Agent AI Systems — Design, deploy, and orchestrate intelligent agent architectures (LangChain, CrewAI, AutoGen, custom frameworks) that automate complex workflows and reduce manual intervention by up to 70%
+---
 
-→ Immersive Web Experiences — Build performant 3D/interactive web platforms using Three.js, GSAP, WebGL, and Web Audio API with sub-2s load times and 60fps rendering
+### ━━━ The 3 Core Pillars (Career Accelerator) ━━━
 
-→ AI API Integration — Seamless production integration of OpenAI, Anthropic Claude, Google Gemini, and open-source LLMs into SaaS products, handling rate limiting, cost optimization, and reliability
+#### 1. AI Systems Engineer
+→ **Autonomous Multi-Agent Orchestration:** Design, benchmark, and deploy sovereign agent harnesses (LangChain, CrewAI, AutoGen, custom autonomous harnesses) automating end-to-end workflows and slashing manual overhead by up to 70%.
+→ **Robust Core Engineering:** Polyglot backend mastery in **Python 3.12 (uv)** and **Java 21 LTS** leveraging Project Loom virtual threads, sealed hierarchies, and exhaustive pattern matching.
+→ **Contextual RAG & Model Optimization:** Production integration of LLMs with strict budget governance, rate-limiting control, and deterministic evaluation suites.
 
-→ Creative AI Tools — End-to-end development of AI-powered applications for music production, content generation, and creative workflows
+#### 2. Trust & Safety Specialist
+→ **Algorithmic Moderation & Integrity:** 8+ years executing high-stakes safety protocols, content integrity, and edge-case classification for tier-1 tech ecosystems.
+→ **Zero-Leak Security Hardening:** Comprehensive secrets auditing and rotation with Gitleaks (**0 leaks across public repos**), OWASP Top 10 input validation, and strict prompt injection defenses.
+→ **Confidential AI & Governance:** Data boundary isolation, zero unauthorized cloud spending, and verifiable compliance.
 
-━━━ Current Projects & Impact ━━━
+#### 3. Creative Technologist (3D WebGL + Music Tech)
+→ **Immersive Web Experiences (HYPERGL):** Performant 3D/WebGPU platforms utilizing Three.js r187, GLSL/WGSL procedural shaders, and GSAP with 60 FPS sustained on limited hardware (Intel UHD 620 baseline).
+→ **Vocal Synthesis & AI Audio Pipelines:** Stem separation with UVR5, RVC v2 neural voice cloning, and prosodic adaptation across PT-BR, Catalan, and Spanish at -14 LUFS / EBU R128 standards.
+→ **Spatial & Audio-Reactive Computing:** Real-time Web Audio API analysers and GPGPU particle systems for multi-sensory storytelling.
 
-◆ Judas Experience — Immersive cyberpunk web platform with real-time 3D environments, spatial audio, and AI-driven narrative systems
+---
 
-◆ Belentani AI Ecosystem — Multi-agent system orchestrating 5+ specialized AI agents for automated music production workflows
+### ━━━ Verified Production Systems (Honest Button: Real Evidence) ━━━
 
-◆ Cassandra Complex — Mental health portal powered by 7 specialized AI agents delivering personalized therapeutic interactions
+◆ **Michelle Room (3D Mansión):** Photometric HDR & procedural WebGL shader mansion deployed directly to GitHub Pages. Zero 404 errors, clean production bundle.
+◆ **Catamaranes Concierge:** Multilingual conversational NLU engine evaluated across 2,009 synthetic inquiries (ES, CA, EN, FR, DE) with >88.9% accuracy and 11/11 behavioral assertions passing (Exit: 0).
+◆ **Belentani Java Lab 2.0:** Java 21 LTS platform running Project Loom virtual thread concurrency, exhaustive pattern matching, and GkMedia PCM/texture buffers with 27/27 JUnit tests green.
+◆ **Ecosistema Belentani Hub:** Master portal linking 67 live experiences with 0 broken links confirmed by automated crawler audit.
+◆ **Living Bio & Interactive Terminal:** Interactive web terminal emulator connected to the Belentani OS and Java 21 runtime with Web Audio API synthesizer feedback.
 
-━━━ Tech Stack ━━━
+---
 
-Languages: Python, TypeScript, JavaScript
-Backend: FastAPI, Node.js, REST APIs, GraphQL
-Frontend: React, Next.js, Three.js, GSAP, WebGL
-Data: PostgreSQL, MongoDB, Vector Databases (Pinecone, ChromaDB)
-AI/ML: LangChain, CrewAI, OpenAI API, Hugging Face, RAG Pipelines
-DevOps: Docker, Kubernetes, CI/CD, AWS/GCP
-Tools: Git, Figma, Vercel, Supabase
+### ━━━ Tech Stack ━━━
 
-━━━ Credentials ━━━
+• **Languages:** Java 21 LTS (Loom), TypeScript, JavaScript, Python 3.12 (uv), GLSL / WGSL, HTML5 / CSS3
+• **AI & Agentic Systems:** LangChain, CrewAI, AutoGen, Agent Harness Studio, RAG Pipelines, Prompt Sanitization
+• **Frontend & 3D:** React, Next.js, Three.js r187, WebGL2 / WebGPU, GSAP, Tailwind CSS, Web Audio API
+• **Backend & Systems:** FastAPI, Node.js, Spring / Maven, REST APIs, PostgreSQL, Redis
+• **DevOps, Cloud & Security:** Docker, Google Cloud Platform (BigQuery CLI `bq`, GCS), GitHub Actions, Gitleaks, Cloudflare Wrangler
 
-🎓 Master in AI for Creative Industries (LABASAD) — Barcelona
-🏢 8+ years at TELUS DIGITAL (Google account) — Pattern analysis, data intelligence, quality systems
-📍 Barcelona, Spain | Open to remote collaboration
+---
 
-━━━ Let's Connect ━━━
+### ━━━ Credentials & Contact ━━━
 
-→ Looking to collaborate on AI-powered products, multi-agent systems, or immersive web projects
-→ Available for consulting, fractional AI engineer roles, and creative technology partnerships
-→ DM me or email: belentani7pedro@gmail.com
+🎓 **Master in AI for Creative Industries** — LABASAD, Barcelona  
+🏢 **8+ years at TELUS DIGITAL (Google Account)** — Pattern Analysis & Algorithmic Trust & Safety  
+📍 **Barcelona, Spain / São Paulo, Brazil** | Open to global remote engineering & advisory  
 
-#AI #MultiAgentSystems #LangChain #CrewAI #CreativeTech #Python #ThreeJS #MusicTech #FastAPI #NextJS #OpenAI #GenerativeAI #WebGL #FullStackDeveloper #AITools #MachineLearning #DataScience #DeepLearning
+→ **Portfolio & Bio:** https://belentani.es | `cv-pedro-belentani.html`  
+→ **GitHub:** https://github.com/belentani (and `belentani7`)  
+→ **Email:** belentani7pedro@gmail.com  
