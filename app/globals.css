@@ -165,3 +165,18 @@ h1, h2, h3, h4, h5, h6 {
   border-color: rgba(255,255,255,0.08);
   margin: 2rem 0;
 }
+
+/* Shared navigation and motion safeguards; retain the gold editorial identity. */
+:focus-visible { outline: 2px solid #EAB308; outline-offset: 4px; }
+.skip-link { position: fixed; z-index: 100; left: 1rem; top: .75rem; transform: translateY(-200%); padding: .8rem 1rem; color: #0A0A0A; background: #EAB308; border-radius: .5rem; }
+.skip-link:focus { transform: none; }
+main section[id] { scroll-margin-top: 5rem; }
+main, main section { min-width: 0; }
+.prose { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+@media (forced-colors: active) {
+  .text-gradient-gold { background: none; -webkit-text-fill-color: CanvasText; color: CanvasText; }
+}
