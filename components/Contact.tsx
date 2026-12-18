@@ -1,8 +1,21 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { useState, type FormEvent } from "react";
 
 export default function Contact() {
+  const [draftOpened, setDraftOpened] = useState(false);
+  function openMailDraft(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const name = String(data.get("name") ?? "").trim();
+    const email = String(data.get("email") ?? "").trim();
+    const subject = String(data.get("subject") ?? "").trim();
+    const message = String(data.get("message") ?? "").trim();
+    const body = `${message}\n\n${name}\n${email}`;
+    window.location.href = `mailto:belentani7pedro@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setDraftOpened(true);
+  }
   return (
     <section id="contact" className="py-32 px-6 relative">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-24 bg-gradient-to-b from-transparent via-gold/30 to-transparent" />
@@ -35,46 +48,39 @@ export default function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <form className="space-y-6">
-              <div className="grid grid-cols-2 gap-4">
+            <form onSubmit={openMailDraft} className="space-y-6">
+              <p className="text-sm text-neutral-400">Prepara un borrador en tu aplicación de correo. No se envían datos automáticamente desde esta web.</p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs text-neutral-400 mb-2 uppercase tracking-wider">
-                    Nombre
-                  </label>
+                  <label htmlFor="contact-name" className="block text-xs text-neutral-400 mb-2 uppercase tracking-wider">Nombre</label>
                   <input
-                    type="text"
-                    className="w-full bg-surface-light border border-white/5 rounded-xl px-5 py-4 text-sm text-neutral-200 focus:outline-none focus:border-gold/50 transition-colors placeholder:text-neutral-600"
+                    type="text" id="contact-name" name="name" autoComplete="name" required maxLength={100}
+                    className="w-full min-w-0 bg-surface-light border border-white/15 rounded-xl px-5 py-4 text-sm text-neutral-200 focus:outline-none focus:border-gold/50 transition-colors placeholder:text-neutral-600"
                     placeholder="Tu nombre"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs text-neutral-400 mb-2 uppercase tracking-wider">
-                    Email
-                  </label>
+                  <label htmlFor="contact-email" className="block text-xs text-neutral-400 mb-2 uppercase tracking-wider">Email</label>
                   <input
-                    type="email"
-                    className="w-full bg-surface-light border border-white/5 rounded-xl px-5 py-4 text-sm text-neutral-200 focus:outline-none focus:border-gold/50 transition-colors placeholder:text-neutral-600"
+                    type="email" id="contact-email" name="email" autoComplete="email" required maxLength={254}
+                    className="w-full min-w-0 bg-surface-light border border-white/15 rounded-xl px-5 py-4 text-sm text-neutral-200 focus:outline-none focus:border-gold/50 transition-colors placeholder:text-neutral-600"
                     placeholder="tu@email.com"
                   />
                 </div>
               </div>
               <div>
-                <label className="block text-xs text-neutral-400 mb-2 uppercase tracking-wider">
-                  Asunto
-                </label>
+                <label htmlFor="contact-subject" className="block text-xs text-neutral-400 mb-2 uppercase tracking-wider">Asunto</label>
                 <input
-                  type="text"
-                  className="w-full bg-surface-light border border-white/5 rounded-xl px-5 py-4 text-sm text-neutral-200 focus:outline-none focus:border-gold/50 transition-colors placeholder:text-neutral-600"
+                  type="text" id="contact-subject" name="subject" required maxLength={120}
+                  className="w-full min-w-0 bg-surface-light border border-white/15 rounded-xl px-5 py-4 text-sm text-neutral-200 focus:outline-none focus:border-gold/50 transition-colors placeholder:text-neutral-600"
                   placeholder="Trust & Safety, AI Eval, Proyecto..."
                 />
               </div>
               <div>
-                <label className="block text-xs text-neutral-400 mb-2 uppercase tracking-wider">
-                  Mensaje
-                </label>
+                <label htmlFor="contact-message" className="block text-xs text-neutral-400 mb-2 uppercase tracking-wider">Mensaje</label>
                 <textarea
-                  rows={5}
-                  className="w-full bg-surface-light border border-white/5 rounded-xl px-5 py-4 text-sm text-neutral-200 focus:outline-none focus:border-gold/50 transition-colors resize-none placeholder:text-neutral-600"
+                  id="contact-message" name="message" required maxLength={1200} rows={5}
+                  className="w-full min-w-0 bg-surface-light border border-white/15 rounded-xl px-5 py-4 text-sm text-neutral-200 focus:outline-none focus:border-gold/50 transition-colors resize-none placeholder:text-neutral-600"
                   placeholder="Cuéntame sobre tu proyecto o necesidad..."
                 />
               </div>
@@ -82,7 +88,7 @@ export default function Contact() {
                 type="submit"
                 className="w-full py-4 rounded-xl bg-gradient-to-r from-gold to-gold-light text-black font-semibold text-sm hover:shadow-lg hover:shadow-gold/20 transition-all duration-300 flex items-center justify-center gap-2"
               >
-                Enviar mensaje
+                Abrir borrador de correo
                 <svg
                   className="w-4 h-4"
                   fill="none"
@@ -97,6 +103,7 @@ export default function Contact() {
                   />
                 </svg>
               </button>
+              <p role="status" className="text-xs text-neutral-400">{draftOpened ? "Si tu aplicación de correo no se ha abierto, utiliza el enlace de email directo. El mensaje no se ha enviado automáticamente." : ""}</p>
             </form>
           </motion.div>
 
@@ -142,7 +149,7 @@ export default function Contact() {
                 <a
                   href="https://linkedin.com/in/pedro-belentani"
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-4 text-neutral-400 hover:text-gold transition-colors group"
                 >
                   <div className="w-10 h-10 rounded-xl bg-surface-light flex items-center justify-center group-hover:bg-gold/10 transition-colors">
@@ -164,7 +171,7 @@ export default function Contact() {
                 <a
                   href="https://github.com/belentani7pedro"
                   target="_blank"
-                  rel="noopener"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-4 text-neutral-400 hover:text-gold transition-colors group"
                 >
                   <div className="w-10 h-10 rounded-xl bg-surface-light flex items-center justify-center group-hover:bg-gold/10 transition-colors">
