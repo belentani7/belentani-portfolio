@@ -56,8 +56,9 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-bg text-neutral-200">
+        <a href="#main-content" className="skip-link">Saltar al contenido principal</a>
         <Navbar />
-        <main>{children}</main>
+        <main id="main-content" tabIndex={-1}>{children}</main>
         <Footer />
       </body>
     </html>
