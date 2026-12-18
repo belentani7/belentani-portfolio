@@ -1,93 +1,89 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { useEffect, useState } from "react";
 
-function Particles() {
-  const [particles] = useState(() =>
-    Array.from({ length: 50 }, (_, i) => ({
-      id: i,
-      x: Math.random() * 100,
-      y: Math.random() * 100,
-      size: Math.random() * 3 + 1,
-      delay: Math.random() * 5,
-      duration: Math.random() * 10 + 10,
-    }))
-  );
+const WORDS = [
+  "Engenharia de Produto Independente",
+  "Orquestração Multi-Agente & Sistemas IA",
+  "Arquitetura Trust & Safety & AES-256",
+  "Experiências 3D WebGL & Produção Vocal",
+];
 
+function createParticles() {
+  let seed = 2027;
+  const random = () => {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    return seed / 4294967296;
+  };
+  return Array.from({ length: 32 }, (_, id) => ({
+    id, x: random() * 100, y: random() * 100,
+    size: random() * 3 + 1, delay: random() * 5, duration: random() * 10 + 10,
+  }));
+}
+const PARTICLES = createParticles();
+
+function Particles() {
+  const reduced = useReducedMotion();
   return (
-    <div className="absolute inset-0 overflow-hidden pointer-events-none">
-      {particles.map((p) => (
+    <div aria-hidden="true" className="absolute inset-0 overflow-hidden pointer-events-none">
+      {PARTICLES.map((p) => (
         <motion.div
           key={p.id}
           className="absolute rounded-full bg-gold/20"
-          style={{
-            left: `${p.x}%`,
-            top: `${p.y}%`,
-            width: p.size,
-            height: p.size,
-          }}
-          animate={{
-            y: [0, -30, 0],
-            opacity: [0.1, 0.6, 0.1],
-          }}
-          transition={{
-            duration: p.duration,
-            repeat: Infinity,
-            delay: p.delay,
-            ease: "easeInOut",
-          }}
+          style={{ left: `${p.x}%`, top: `${p.y}%`, width: p.size, height: p.size }}
+          animate={reduced ? { opacity: 0.3 } : { y: [0, -30, 0], opacity: [0.1, 0.6, 0.1] }}
+          transition={reduced ? { duration: 0 } : { duration: p.duration, repeat: Infinity, delay: p.delay, ease: "easeInOut" }}
         />
       ))}
     </div>
   );
 }
 
-function TypeWriter({ words }: { words: string[] }) {
+function TypeWriter() {
+  const reduced = useReducedMotion();
   const [index, setIndex] = useState(0);
-  const [text, setText] = useState("");
+  const [text, setText] = useState(WORDS[0]);
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
-    const current = words[index];
-    const timeout = setTimeout(
-      () => {
-        if (!isDeleting) {
-          setText(current.substring(0, text.length + 1));
-          if (text === current) {
-            setTimeout(() => setIsDeleting(true), 2000);
-          }
-        } else {
-          setText(current.substring(0, text.length - 1));
-          if (text === "") {
-            setIsDeleting(false);
-            setIndex((prev) => (prev + 1) % words.length);
-          }
-        }
-      },
-      isDeleting ? 50 : 100
-    );
+    if (reduced) return;
+    const current = WORDS[index];
+    const full = !isDeleting && text === current;
+    const empty = isDeleting && text === "";
+    const timeout = setTimeout(() => {
+      if (full) setIsDeleting(true);
+      else if (empty) {
+        setIsDeleting(false);
+        setIndex((previous) => (previous + 1) % WORDS.length);
+      } else {
+        setText(current.slice(0, text.length + (isDeleting ? -1 : 1)));
+      }
+    }, full ? 2000 : empty ? 200 : isDeleting ? 50 : 100);
     return () => clearTimeout(timeout);
-  }, [text, isDeleting, index, words]);
+  }, [text, isDeleting, index, reduced]);
 
   return (
-    <span className="text-gradient-gold">
-      {text}
-      <span className="animate-pulse">|</span>
-    </span>
+    <>
+      <span className="sr-only" lang="pt-BR">{WORDS.join(". ")}</span>
+      <span aria-hidden="true" lang="pt-BR" className="text-gradient-gold">
+        {reduced ? WORDS[0] : text}
+        {!reduced && <span className="animate-pulse">|</span>}
+      </span>
+    </>
   );
 }
 
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center px-6 relative overflow-hidden noise-overlay">
+    <section className="min-h-svh flex items-center justify-center px-4 pb-24 pt-28 sm:px-6 relative overflow-hidden noise-overlay">
       {/* Background effects */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(202,138,4,0.08)_0%,transparent_70%)]" />
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/5 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-gold/3 rounded-full blur-3xl" />
       <Particles />
 
-      <div className="max-w-5xl mx-auto text-center relative z-10">
+      <div className="w-full min-w-0 max-w-5xl mx-auto text-center relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
@@ -98,7 +94,7 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.3, duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8"
+            className="inline-flex max-w-full items-center gap-2 px-4 py-2 rounded-full glass mb-8"
           >
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
             <span className="text-xs text-neutral-400 tracking-wider uppercase">
@@ -115,22 +111,15 @@ export default function Hero() {
             Independent Product Engineering · AI Systems · Trust &amp; Safety · 3D WebGL
           </motion.p>
 
-          <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold mb-6 font-display leading-[0.9] tracking-tight">
+          <h1 className="break-words text-[clamp(2.75rem,10vw,8rem)] font-bold mb-6 font-display leading-[0.95] tracking-tight">
             <span className="block text-neutral-200">Pedro</span>
             <span className="block text-gradient-gold gradient-animated">
               Belentani
             </span>
           </h1>
 
-          <div className="text-xl md:text-2xl text-neutral-400 mb-4 h-10">
-            <TypeWriter
-              words={[
-                "Engenharia de Produto Independente (2026)",
-                "Orquestração Multi-Agente & Sistemas IA",
-                "Arquitetura Trust & Safety & AES-256",
-                "Experiências 3D WebGL & Produção Vocal",
-              ]}
-            />
+          <div className="min-h-[3.5em] text-lg sm:text-xl md:text-2xl text-neutral-400 mb-4 break-words">
+            <TypeWriter />
           </div>
 
           <motion.p
@@ -181,7 +170,7 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 1.3 }}
-            className="mt-20 grid grid-cols-3 gap-8 max-w-md mx-auto"
+            className="mt-16 grid grid-cols-3 gap-3 sm:gap-8 max-w-md mx-auto"
           >
             {[
               { value: "7 Anos", label: "Trust & Safety Global" },
@@ -189,7 +178,7 @@ export default function Hero() {
               { value: "4", label: "Idiomas (PT/ES/EN/CA)" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
-                <div className="text-2xl font-bold text-gold font-display">
+                <div className="text-xl sm:text-2xl font-bold text-gold font-display break-words">
                   {stat.value}
                 </div>
                 <div className="text-xs text-neutral-500 mt-1">{stat.label}</div>
@@ -204,6 +193,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2 }}
+        aria-hidden="true"
         className="absolute bottom-8 left-1/2 -translate-x-1/2"
       >
         <motion.div
