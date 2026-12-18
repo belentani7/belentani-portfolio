@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { useState, useEffect, useRef } from "react";
 
 const navLinks = [
   { href: "/#about", label: "Sobre mí" },
@@ -15,16 +14,36 @@ const navLinks = [
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
-    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 768px)");
+    const closeOnDesktop = () => { if (media.matches) setOpen(false); };
+    media.addEventListener("change", closeOnDesktop);
+    return () => media.removeEventListener("change", closeOnDesktop);
   }, []);
 
   return (
     <>
       <nav
+        aria-label="Navegación principal"
+        onKeyDown={(event) => {
+          if (open && event.key === "Escape") {
+            setOpen(false);
+            menuButton.current?.focus();
+            event.preventDefault();
+          }
+        }}
+        onBlur={(event) => {
+          if (open && !event.currentTarget.contains(event.relatedTarget)) setOpen(false);
+        }}
         className={`fixed top-0 w-full z-50 transition-all duration-500 ${
           scrolled
             ? "glass-strong shadow-lg shadow-black/20"
@@ -61,7 +80,7 @@ export default function Navbar() {
               Plataforma ↗
             </a>
             <a
-              href="#contact"
+              href="/#contact"
               className="ml-2 px-5 py-2 rounded-lg bg-gold/10 border border-gold/20 text-gold text-sm font-medium hover:bg-gold/20 transition-colors"
             >
               Hablemos
@@ -69,11 +88,15 @@ export default function Navbar() {
           </div>
 
           <button
-            className="md:hidden text-neutral-400 p-2"
-            onClick={() => setOpen(!open)}
-            aria-label="Menu"
+            ref={menuButton}
+            type="button"
+            className="md:hidden min-h-11 min-w-11 text-neutral-300 p-2 flex items-center justify-center"
+            onClick={() => setOpen((value) => !value)}
+            aria-label="Menú principal"
+            aria-expanded={open}
+            aria-controls="portfolio-mobile-nav"
           >
-            <div className="w-5 h-4 relative flex flex-col justify-between">
+            <span aria-hidden="true" className="w-5 h-4 relative flex flex-col justify-between">
               <span
                 className={`w-full h-0.5 bg-current transition-all duration-300 ${
                   open ? "rotate-45 translate-y-[7px]" : ""
@@ -89,52 +112,22 @@ export default function Navbar() {
                   open ? "-rotate-45 -translate-y-[7px]" : ""
                 }`}
               />
-            </div>
+            </span>
           </button>
         </div>
+        <div id="portfolio-mobile-nav" className={`${open ? "block" : "hidden"} md:hidden max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-white/10 bg-bg/95 px-6 py-5 backdrop-blur-xl`}>
+          <div className="mx-auto max-w-6xl space-y-1">
+            {navLinks.map((item) => (
+              <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className="block rounded-lg px-3 py-3 text-lg text-neutral-200 hover:bg-white/5 hover:text-gold">
+                {item.label}
+              </Link>
+            ))}
+            <a href="https://www.belentani.es" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} className="block rounded-lg px-3 py-3 text-lg text-gold hover:bg-white/5">
+              Plataforma ↗
+            </a>
+          </div>
+        </div>
       </nav>
-
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            className="fixed inset-0 z-40 bg-bg/95 backdrop-blur-xl md:hidden flex flex-col items-center justify-center"
-          >
-            <div className="space-y-2">
-              {navLinks.map((l, i) => (
-                <motion.div
-                  key={l.href}
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: i * 0.05 }}
-                >
-                  <Link
-                    href={l.href}
-                    onClick={() => setOpen(false)}
-                    className="block py-4 text-2xl font-display text-neutral-300 hover:text-gold transition-colors text-center"
-                  >
-                    {l.label}
-                  </Link>
-                </motion.div>
-              ))}
-              <motion.a
-                href="https://www.belentani.es"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setOpen(false)}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: navLinks.length * 0.05 }}
-                className="block py-4 text-2xl font-display text-gold hover:text-gold-light transition-colors text-center"
-              >
-                Plataforma ↗
-              </motion.a>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
     </>
   );
 }
