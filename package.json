@@ -9,7 +9,7 @@
     "preview": "next dev",
     "check": "tsc --noEmit",
     "format": "prettier --write .",
-    "test": "node --test tests/"
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "framer-motion": "^11.0.0",
