@@ -15,6 +15,19 @@ const format = (n: number | null) => n === null ? "N/A" : (n * 100).toFixed(1) +
 export default function EvaluationLab() {
   const [rows, setRows] = useState(samples);
   const m = evaluate(rows);
+  function downloadEvidence() {
+    const report = { schemaVersion: 1, dataKind: "synthetic", modelGenerated: false,
+      exportedAt: new Date().toISOString(), cases: rows.map(row => ({...row})), metrics: m,
+      limitations: "Editable synthetic binary labels; not a production benchmark or model evaluation." };
+    const url = URL.createObjectURL(new Blob([JSON.stringify(report, null, 2)], {type:"application/json"}));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "synthetic-safety-evaluation.json";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
   return (
     <section lang="en" className="mx-auto max-w-5xl px-5 py-20">
       <a href="../" className="text-gold-light underline">Return to portfolio</a>
@@ -33,6 +46,8 @@ export default function EvaluationLab() {
         {rows.map((row,i) => <label key={row.name} className="flex flex-wrap items-center justify-between gap-3 py-4"><span>{row.name}<span className="block text-sm text-neutral-400">Reference: {row.expected ? "flag" : "allow"}</span></span><span className="flex items-center gap-2"><input type="checkbox" checked={row.predicted} onChange={e => setRows(old => old.map((r,j) => i === j ? {...r,predicted:e.target.checked} : r))}/> Predicted flag</span></label>)}
       </div>
       <button className="mt-4 rounded-md border border-gold-light px-4 py-2 text-gold-light focus-visible:outline focus-visible:outline-2" onClick={() => setRows(samples)}>Reset predictions</button>
+      <button type="button" className="ml-3 mt-4 rounded-md border border-gold-light px-4 py-2 text-gold-light focus-visible:outline focus-visible:outline-2" onClick={downloadEvidence}>Export evaluation evidence (JSON)</button>
+      <p className="mt-2 text-sm text-neutral-400">Export the current labels, counts and metrics locally for independent reproduction. No data is sent to a server.</p>
       <h2 className="mt-12 text-2xl font-semibold">Interpretation and limitations</h2>
       <p className="mt-3 text-neutral-300">Precision measures the share of flagged cases that truly require a flag; recall measures the share of reference violations found. Neither captures severity, reviewer disagreement, fairness or calibration. Undefined ratios are reported as N/A. A real evaluation needs representative, independently labeled data and documented policy criteria.</p>
       <p className="mt-4"><a className="text-gold-light underline" href="https://github.com/belentani7/belentani-portfolio">Source and reproducible Java / JavaScript tests</a></p>
