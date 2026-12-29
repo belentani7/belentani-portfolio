@@ -20,3 +20,23 @@ test("metric counts are invariant under input order", () => {
 test("reject non-boolean predicted labels", () => {
   assert.throws(() => evaluate([{ expected: true, predicted: "true" }]), TypeError);
 });
+
+test('export evidence reproduces the edited labels and all metrics without extra fields', async () => {
+  const { buildEvidence } = await import('../lib/evaluation.mjs');
+  const original = [{ name: 'Synthetic 1', expected: true, predicted: false, extra: 'not exported' }, { name: 'Synthetic 2', expected: false, predicted: true }];
+  const timestamp = new Date('2026-12-29T00:00:00Z');
+  const evidence = buildEvidence(original, timestamp);
+  assert.equal(evidence.schemaVersion, 1);
+  assert.equal(evidence.dataKind, 'synthetic');
+  assert.equal(evidence.modelGenerated, false);
+  assert.equal(evidence.exportedAt, timestamp.toISOString());
+  assert.deepEqual(evidence.cases, original.map(({name,expected,predicted})=>({name,expected,predicted})));
+  assert.deepEqual(evidence.metrics, evaluate(original));
+  original[0].predicted = true;
+  assert.equal(evidence.cases[0].predicted, false);
+  assert.doesNotThrow(() => JSON.stringify(evidence));
+});
+test('export preserves undefined ratios as null', async () => {
+  const { buildEvidence } = await import('../lib/evaluation.mjs');
+  assert.equal(buildEvidence([{name:'Synthetic',expected:false,predicted:false}]).metrics.precision, null);
+});
