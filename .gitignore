@@ -71,3 +71,8 @@ target/
 *.class
 .vercel/
 .claude/
+
+# Keep local editor and agent bundles outside the product repository
+/.cursor/
+/.cursorrules
+/.vscode/
