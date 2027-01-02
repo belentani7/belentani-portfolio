@@ -19,3 +19,18 @@
 ## Evidencia
 
 <!-- Salida de tests, capturas o enlaces. -->
+
+## Tipo de cambio
+
+- [ ] Corrección
+- [ ] Nueva funcionalidad
+- [ ] Documentación
+- [ ] Mantenimiento
+- [ ] Seguridad
+
+## Validación adicional
+
+- [ ] Añadí o actualicé pruebas cuando corresponde.
+- [ ] No incluí secretos ni archivos generados.
+
+## Riesgos y notas de despliegue
